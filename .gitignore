@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Results — keep final scenario runs, exclude early test/phase6 runs
+results/test/
+results/phase6_*/
+results/last_run.txt
+
+# Docker build cache (not stored here, but just in case)
+.docker/

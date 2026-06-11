@@ -1,0 +1,15 @@
+- The report should have a title
+- The report should have an abstract
+    - The abstract should include the type (survey, implementation, research, or combination) of the project
+    - The abstract should summarize the contributions of the project
+- If the number of members is more than 1, the report should list the contributions of each member (right after the abstract)
+- The report should have one of the following two items (right after the abstract or the contributions of each member)
+    - A statement that the report does not have any double assignment or any completed work before this semester
+    - Any double assignment (e.g., your thesis, the project of another course) or any completed work before this semester
+- The report should also have one of the following two items (right after the item above)
+    - A statement that you do not use any artificial-intelligence tool (e.g., grammarly, ChatGPT)
+    - Any artificial-intelligence tool that you use and how you use it
+- We will perform plagiarism checking
+    - The similarity score should match the claimed contributions
+    - Acceptable example: you claim to survey one paper in the report, and you have a high similairy score with it
+    - Non-acceptable example: you claim to survey many papers in the report, but the checking indicates that you only survey one paper
